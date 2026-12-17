@@ -170,6 +170,14 @@ h1, h2, h3, h4, strong { color: var(--heading); }
 .paper-details h4 a { color: inherit; }
 .authors { color: var(--muted); font-size: 14px; line-height: 1.55; }
 .links { display: flex; flex-wrap: wrap; gap: 4px 16px; margin-top: auto; padding-top: 9px; font-size: 14px; font-weight: 600; }
+.paper-grid > li:only-child h4 { text-wrap: balance; }
+@media (min-width: 721px) {
+  .paper-grid > li:only-child { grid-column: 1 / -1; }
+  .paper-grid > li:only-child .paper-card { flex-direction: row; }
+  .paper-grid > li:only-child .paper-figure { width: 36%; aspect-ratio: 1.8; }
+  .paper-grid > li:only-child .paper-details { border-top: 0; border-left: 1px solid var(--dim-rule); justify-content: center; }
+  .paper-grid > li:only-child .links { margin-top: 0; }
+}
 .service { margin-top: 46px; border-top: 1px solid var(--rule); }
 .service, .awards {
   display: grid;

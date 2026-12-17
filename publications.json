@@ -1,5 +1,43 @@
 [
   {
+    "scholar_id": null,
+    "scholar_title": null,
+    "arxiv_id": "2612.27114",
+    "title": "CARI: Chain-Aware Recursive Induction Towards Coherent Multi-Step Visual Reasoning",
+    "authors": [
+      "Chengtai Li",
+      "Huiwen Chen",
+      "Jianfeng Ren",
+      "Ruibin Bai",
+      "Yitian Zhao",
+      "Xudong Jiang"
+    ],
+    "equal_contribution": [
+      "Chengtai Li",
+      "Huiwen Chen"
+    ],
+    "year": 2027,
+    "venue": "AAAI",
+    "links": {
+      "Paper": "https://arxiv.org/abs/2612.27114",
+      "Project": "https://hawn999.github.io/CAVR/"
+    },
+    "figure": "assets/cari.webp",
+    "figure_alt": "Three overlapping windows and recursive prediction steps in a CAVR visual reasoning task",
+    "figure_source": {
+      "figure_number": 1,
+      "pdf_page": 2,
+      "crop_pt": [
+        65,
+        62,
+        547,
+        330
+      ],
+      "pdf_sha256": "ec4f7871d0515574ffcabb0e8f7764c24f0ca084e36dd7ee73f44ccea9c85b9d",
+      "source_url": "https://arxiv.org/pdf/2612.27114"
+    }
+  },
+  {
     "scholar_id": "vYL7B1UAAAAJ:roLk4NBRz8UC",
     "scholar_title": "HygieneRoboBench: Benchmarking Hygiene-Aware Planning for Household Robots",
     "title": "HygieneRoboBench: Benchmarking Hygiene-Aware Planning for Household Robots",
