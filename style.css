@@ -179,16 +179,16 @@ h1, h2, h3, h4, strong { color: var(--heading); }
   padding-block: 30px;
   border-bottom: 1px solid var(--rule);
 }
-.award-list li + li { margin-top: 10px; }
+.award-list li { display: grid; grid-template-columns: 104px 1fr; }
+.award-list li + li { margin-top: 14px; }
+.award-list small { display: block; color: var(--muted); font-size: .93em; text-wrap: balance; }
 .award-list span {
-  display: inline-block;
-  width: 104px;
   color: var(--muted);
   font-variant-numeric: tabular-nums;
 }
 @media (max-width: 450px) {
   .award-list { font-size: clamp(13px, 3.6vw, 15px); }
-  .award-list span { width: 6.1em; }
+  .award-list li { grid-template-columns: 6.1em 1fr; }
 }
 footer { padding: 20px 0 32px; justify-content: space-between; font-size: 14px; color: var(--muted); }
 
