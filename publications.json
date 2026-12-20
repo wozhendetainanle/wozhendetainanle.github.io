@@ -34,6 +34,33 @@
     }
   },
   {
+    "scholar_id": "vYL7B1UAAAAJ:hqOjcs7Dif8C",
+    "scholar_title": "ArtiLogic: Manual-Grounded Generation of 3D Appliances with Physically Executable Logic",
+    "arxiv_id": "2612.20635",
+    "title": "ArtiLogic: Manual-Grounded Generation of 3D Appliances with Physically Executable Logic",
+    "authors": [
+      "Jinze Wu",
+      "Yurun Chen",
+      "Minchao Jiang",
+      "Xun Zhang",
+      "Chengtai Li",
+      "Wentao Zhu"
+    ],
+    "year": 2026,
+    "venue": "arXiv",
+    "links": {
+      "Paper": "https://arxiv.org/abs/2612.20635",
+      "Project": "https://jz-wu.github.io/artilogic/"
+    },
+    "figure": "assets/artilogic.webp",
+    "figure_alt": "Appliance parts and operating states generated from user manuals and product images",
+    "figure_source": {
+      "figure_number": 1,
+      "source_url": "https://arxiv.org/html/2612.20635v1/teaser_img.png",
+      "image_sha256": "cb264971de69b872694351b408f4af9155ba42bde3b2b045accda653abac186b"
+    }
+  },
+  {
     "scholar_id": "vYL7B1UAAAAJ:roLk4NBRz8UC",
     "scholar_title": "HygieneRoboBench: Benchmarking Hygiene-Aware Planning for Household Robots",
     "title": "HygieneRoboBench: Benchmarking Hygiene-Aware Planning for Household Robots",
